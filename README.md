@@ -3,6 +3,7 @@
 🎓 Second-year Computer Engineering student<br/>
 📢 Advocate for AI literacy on campus<br/>
 🤖 Interested in Machine Learning<br/>
+
 Connect with Me [LinkedIn](www.linkedin.com/in/destiny--brown)
 
 
