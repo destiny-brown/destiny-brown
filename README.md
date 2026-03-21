@@ -4,7 +4,7 @@
 📢 Advocate for AI literacy on campus<br/>
 🤖 Interested in Machine Learning<br/>
 
-Connect with Me [LinkedIn](www.linkedin.com/in/destiny--brown)
+Connect with me @ destiny--brown on Linkedin
 
 
 # 💻 Tech Stack:
