@@ -8,7 +8,7 @@
 
 ## 🚀 Featured Projects
 
-### 1) [MS_Hackathon_Love21](https://github.com/destiny-brown/MS_Hackathon_Love21)
+### 1) [Captain 21](https://github.com/destiny-brown/MS_Hackathon_Love21)
 - Built a full-stack digital platform for Love 21 Foundation (a Hong Kong charity supporting the neurodiverse community) at the Morgan Stanley Code to Give Hackathon as part of Team TriAble.
 - Developed a Next.js public site and supporter dashboards paired with a FastAPI backend, covering donations, volunteering, admin tools, and AI features.
 - Engineered a volunteer engagement system with AI-powered role recommendations, activity registration, hour tracking, and recognition tiers to convert visitors into long-term supporters.
