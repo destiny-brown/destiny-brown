@@ -8,11 +8,11 @@
 
 ## 🚀 Featured Projects
 
-### 1) [impact-hub](https://github.com/destiny-brown/impact-hub)
-- Built a full-stack platform enabling NGOs to manage events and track volunteer requests.
-- Designed object-oriented RESTful APIs using Next.js App Router and integrated PostgreSQL via Prisma ORM for scalable data management.
-- Optimized frontend performance (Lighthouse 95+), improving responsiveness through efficient rendering, fast API responses, and asynchronous Kafka-based event processing.
-- Engineered a CI/CD-integrated API benchmarking pipeline with GitHub Actions, validating reliability under concurrent load and achieving p95 latency below 400ms with zero observed errors.
+### 1) [MS_Hackathon_Love21](https://github.com/destiny-brown/MS_Hackathon_Love21)
+- Built a full-stack digital platform for Love 21 Foundation (a Hong Kong charity supporting the neurodiverse community) at the Morgan Stanley Code to Give Hackathon as part of Team TriAble.
+- Developed a Next.js public site and supporter dashboards paired with a FastAPI backend, covering donations, volunteering, admin tools, and AI features.
+- Engineered a volunteer engagement system with AI-powered role recommendations, activity registration, hour tracking, and recognition tiers to convert visitors into long-term supporters.
+- Delivered accessibility features including multilingual support (English, Cantonese, Mandarin), font-size/contrast controls, and an AI assistant for guided site navigation.
 
 ### 2) [Crowdsource](https://github.com/destiny-brown/Crowdsource)
 - Developed a Python-based project focused on practical workflow automation and data-driven processing.
