@@ -1,6 +1,6 @@
 ## Hi, I’m Destiny 👋
 
-🎓 Computer Engineering student (Incoming Year 3)  
+🎓 Computer Engineering student (Year 3)  
 📢 AI literacy advocate on campus  
 🤖 Building practical systems across software engineering, data, and machine learning
 
